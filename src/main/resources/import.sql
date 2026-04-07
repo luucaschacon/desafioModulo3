@@ -1,0 +1,10 @@
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Lucas Chacon de Oliveira', '457.751.498-23', 8442.29, '1997-02-13', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Letícia Righetto de Oliveira', '450.400.498-46', 5600.0, '1996-08-03', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Heloísa Chacon de Oliveira', '755.597.760-00', 5367.0, '1994-02-19', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Júlio Coelho de Oliveira', '703.027.074-68', 3200.0, '1970-05-06', 2);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Maria Neide Chacon', '572.203.830-02', 1800.0, '1963-07-20', 2);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Sandra Regina Righetto', '207.104.980-20', 2200.0, '1965-09-27', 3);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Josué Viana de Oliveira', '804.323.220-27', 8000.0, '1960-12-19', 3);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Alfredo Rigetto Chacon', '185.908.360-96', 0, '2025-12-27', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Xerife Chacon de Oliveira', '529.829.430-85', 0, '2000-05-05', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Ivone Toledo', '162.544.260-21', 5000.0, '1944-07-10', 1);
